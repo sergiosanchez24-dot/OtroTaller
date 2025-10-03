@@ -1,0 +1,137 @@
+<script>
+
+    let usuario="admin";
+    
+    let producto1 = {
+        nombre:"TV LG Oled",
+        precio:1099,
+        url:"https://www.lg.com/content/dam/channel/wcms/es/images/tv/features/oled2023/oledc3/TV-OLED-C3-02-Intro-Visual-Mobile.jpg",
+        stock:"13",
+        descripcion:"Televisor 50 pulgadas",
+    };
+
+    let producto2 = {
+        nombre:"TV LG Oled",
+        precio:1099,
+        url:"https://www.lg.com/content/dam/channel/wcms/es/images/tv/features/oled2023/oledc3/TV-OLED-C3-02-Intro-Visual-Mobile.jpg",
+        stock:"13",
+        descripcion:"Televisor 50 pulgadas",
+    };
+
+    let producto3 = {
+        nombre:"TV LG Oled",
+        precio:1099,
+        url:"https://www.lg.com/content/dam/channel/wcms/es/images/tv/features/oled2023/oledc3/TV-OLED-C3-02-Intro-Visual-Mobile.jpg",
+        stock:"13",
+        descripcion:"Televisor 50 pulgadas",
+    };
+
+</script>
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda Electrónica</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">ElectroShop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Ofertas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carrusel -->
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://via.placeholder.com/1200x400?text=Bienvenido+a+ElectroShop" class="d-block w-100" alt="Bienvenida">
+      </div>
+      <div class="carousel-item">
+        <img src="https://via.placeholder.com/1200x400?text=Ofertas+en+Móviles" class="d-block w-100" alt="Ofertas en móviles">
+      </div>
+      <div class="carousel-item">
+        <img src="https://via.placeholder.com/1200x400?text=Descuentos+en+Accesorios" class="d-block w-100" alt="Accesorios">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- Sección de productos -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Productos Destacados</h2>
+    <div class="row g-4">
+      <!-- Producto 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://via.placeholder.com/300x200?text=Smartphone" class="card-img-top" alt="Smartphone">
+          <div class="card-body">
+            <h5 class="card-title">Smartphone X</h5>
+            <p class="card-text">Pantalla 6.5", 128GB, Cámara 48MP.</p>
+            <p class="fw-bold">$399</p>
+            <a href="#" class="btn btn-primary w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <!-- Producto 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://via.placeholder.com/300x200?text=Laptop" class="card-img-top" alt="Laptop">
+          <div class="card-body">
+            <h5 class="card-title">Laptop Pro</h5>
+            <p class="card-text">Intel i7, 16GB RAM, SSD 512GB.</p>
+            <p class="fw-bold">$799</p>
+            <a href="#" class="btn btn-primary w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <!-- Producto 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://via.placeholder.com/300x200?text=Auriculares" class="card-img-top" alt="Auriculares">
+          <div class="card-body">
+            <h5 class="card-title">Auriculares Bluetooth</h5>
+            <p class="card-text">Cancelación de ruido, batería 20h.</p>
+            <p class="fw-bold">$99</p>
+            <a href="#" class="btn btn-primary w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 ElectroShop - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
